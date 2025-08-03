@@ -1,0 +1,52 @@
+[gd_scene load_steps=2 format=3 uid="uid://cp6y16wi7ei6t"]
+
+[ext_resource type="PackedScene" uid="uid://dny2sb340px7g" path="res://Scenes/Player.tscn" id="2_c4rge"]
+
+[node name="Cameratesting" type="Node3D"]
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="."]
+use_collision = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, -1, -8)
+size = Vector3(6, 1, 24)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="CSGCombiner3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, -1, -16)
+size = Vector3(12, 1, 4)
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="CSGCombiner3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27, -1, -17)
+size = Vector3(25, 1, 24)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="CSGCombiner3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 4, -16)
+size = Vector3(12, 1, 4)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="CSGCombiner3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 1.5, -19)
+size = Vector3(12, 6, 2)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="CSGCombiner3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 1.5, -13.5)
+size = Vector3(12, 6, 1)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGCombiner3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 1.5, -14.5)
+size = Vector3(7, 6, 11)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGCombiner3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 1.5, -13)
+operation = 2
+size = Vector3(5, 4, 10)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="CSGCombiner3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5, 1.5, -16)
+operation = 2
+size = Vector3(5, 4, 4)
+
+[node name="Player" parent="." instance=ExtResource("2_c4rge")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0808246, -0.493062, 0.831695)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Player"]
+transform = Transform3D(1, 0, 0, 0, 0.932538, 0.361071, 0, -0.361071, 0.932538, 0.00572394, 2.48359, 2.79194)

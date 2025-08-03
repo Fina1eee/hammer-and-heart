@@ -7,9 +7,10 @@ const JUMP_VELOCITY = 10.0
 const ROTATION_SPEED: float = 15.0
 
 @onready var anim = $AnimationTree
+
+
 var attacking: bool = false
 var sprinting: bool
-
 
 func _input(event):
 	if attacking: return
@@ -37,7 +38,7 @@ func _physics_process(delta: float) -> void:
 		sprinting = true
 	#var input_dir := Input.get_vector("Left", "Right", "Forward", "Back")
 	var input_dir := Vector3(Input.get_axis("Left", "Right"), 0, Input.get_axis("Forward", "Back")).normalized()
-
+	
 	
 	if input_dir and not attacking:
 		#determine movement animation to use

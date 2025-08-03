@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://b4d126p2oa8ur"]
+
+[ext_resource type="Script" uid="uid://cudpc1qasxmfo" path="res://Scripts/player_camera.gd" id="1_1hkb3"]
+
+[node name="PlayerCamera" type="Node3D"]
+
+[node name="Node3D" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+script = ExtResource("1_1hkb3")
+
+[node name="SpringArm3D" type="SpringArm3D" parent="Node3D"]
+spring_length = 5.0
+
+[node name="Camera3D" type="Camera3D" parent="Node3D/SpringArm3D"]
